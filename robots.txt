@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aimyraoai.com/sitemap.xml
